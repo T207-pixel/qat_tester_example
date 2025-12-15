@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestReport version="1.0" >
+ <test type="testsuite">
+  <prolog time="2025-12-15T13:30:19">
+   <name>demo</name>
+  </prolog>
+      <message time="2025-12-15T13:30:19" type="LOG">
+        <text>'MyQtProject' is available</text>
+      </message>
+      <message time="2025-12-15T13:30:20" type="LOG">
+        <text>'MyQtProject' was successful started</text>
+      </message>
+      <verification>
+       <scriptedVerificationResult type="PASS" time="2025-12-15T13:30:20">
+        <text>Main Window is opened</text>
+        <detail>Property 'visible' is True</detail>
+       </scriptedVerificationResult>
+      </verification>
+      <verification>
+       <scriptedVerificationResult type="PASS" time="2025-12-15T13:30:20">
+        <text>change_button is visible</text>
+        <detail>Property 'visible' is True</detail>
+       </scriptedVerificationResult>
+      </verification>
+  <epilog time="2025-12-15T13:30:22"/>
+ </test>
+</TestReport>
